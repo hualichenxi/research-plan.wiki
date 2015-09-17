@@ -1,13 +1,24 @@
 # Paper 2
 ### Candidate Titles:  
-1. Semantics in Machine Learning: A Case Study 
+1. Semantics in Machine Learning: A Case Study from stock/traffic prediction
 
 ### Publishing Targets:
-1. WWW(10月17日)
- 
-2. ESWC(1月17日)
 
-3. ISWC（4月30日,7月10日(Industry Track)）   
+### Limitations
 
-### Introduction
-  
+Two basic problems in Machine Learning : 
+
+1) samples selection for consistent prediction:
+
+When selecting samples, ML methods fail in using and interpreting the underlying semantics of data, making prediction not necessarily consistent and accurate, specially if streams are characterized by many major changes over time
+
+2) feature enrichment and supplement for learning:   
+
+Features in most ML are implicit and in most cases, the features are assumed as independent(not exactly),   However in DL, feature is explicit. For example,  in stock market, available data include: i) 沪股通买入／卖出 ii）港股通买入／卖出. ML will use the 4 data to predict. But it's not enough, the 4 data is semantically related based on a concept model. Several new features can be constructed such as 海外资金净流出 .
+
+
+### Scope
+
+1) prediction analysis
+
+2) 
