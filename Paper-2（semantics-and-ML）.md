@@ -19,6 +19,7 @@ Features in most ML are implicit and in most cases, the features are assumed as 
 
 ### Scope
 
-1) prediction analysis
+1) mainly focus on the prediction analysis for the problem with complex and rich semantic associations, such as stock prediction(all kinds of explicit and implicit money, account, policy features), traffic prediction(weather, event, incident, time), disaster prediction
 
-2) 
+2) might not be useful in some traditional ML problems. 
+ 
