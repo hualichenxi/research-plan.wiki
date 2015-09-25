@@ -11,4 +11,6 @@ Based on the reasons, traditional reasoning algorithms, including D/R and, can n
 
 ### Innovations
 
-1. Recognize appropriate trigger point
+1. Recognize appropriate trigger point for reasoning
+
+2. Parallel reasoning algorithm
