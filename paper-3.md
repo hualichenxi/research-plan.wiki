@@ -14,13 +14,9 @@ Most of existing semantic reasoner mainly focus on the semantic data with little
 The reasoning tasks can be expressed and computed by rule-based reasoning way. SWRL is a proposed standard language for the Semantic Web that can be used to express rules as well as logic, combining OWL DL or OWL Lite with a subset of the Rule Markup Language.
 
 ## Major Contributions
-### 1. We propose a elastic and scalable framework for processing large-scale real-time spatial-temporal data.
-1. Recognize appropriate trigger point for reasoning
-
-2. Parallel reasoning algorithm
-
+### 1. We propose a SWRL-based parallel reasoning algorithm
 ### 2. We give corresponding formal definitions and identify several typical application scenarios
-### 3. We evaluate our system.
+### 3. We evaluate our method by comparing the proposed system to existing latest reasoner, including Pellet, Jena and .
 # Problems Specification
 <Describe the problem using formal definitions>
 
