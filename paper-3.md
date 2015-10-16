@@ -16,7 +16,7 @@ The reasoning tasks can be expressed and computed by rule-based reasoning way. S
 ## Major Contributions
 ### 1. We propose a SWRL-based parallel reasoning algorithm
 ### 2. We give corresponding formal definitions and identify several typical application scenarios
-### 3. We evaluate our method by comparing the proposed system to existing latest reasoner, including Pellet, Jena and .
+### 3. We evaluate our method by comparing the proposed system to existing latest reasoner, including Pellet, Jena and Hermit.
 # Problems Specification
 <Describe the problem using formal definitions>
 
