@@ -30,16 +30,39 @@ The reasoning tasks can be expressed and computed by rule-based reasoning way. S
 ## Experiment 1
 
 ### Goal
+evaluate the performance and scalability compared to Pellet, Hermit and Jena. 
 
-### Design 1: operators
+### data
+1.LUBM
 
-### Queries  
+2.DBPedia
 
+3.UOBM
+
+
+### rules 
+
+Convert ontologies to corresponding datalog rules. SWRL rules are DATALOG rules with unary predicates.
+
+LUBM: http://www.cs.ox.ac.uk/isg/tools/RDFox/2014/AAAI/input/LUBM/dlog/LUBM_L.dlog
+
+DBPedia: http://www.cs.ox.ac.uk/isg/tools/RDFox/2014/AAAI/input/DBpedia/dlog/DBpedia_L.dlog
+
+UOBM: http://www.cs.ox.ac.uk/isg/tools/RDFox/2014/AAAI/input/UOBM/dlog/UOBM_L.dlog
+
+### Design
+set parameters:
+
+1. number of rules
+
+2. length of rules
+
+3. number of triples 
+ 
 ### Results
 
 
 ## Experiment 2  
-In the experiment, we give some common application scenarios of ST-RDF in the M2M background. 
 
 ### Goal
 1. show the functionality and generality of ST-RDF by using some common examples in the M2M background   
